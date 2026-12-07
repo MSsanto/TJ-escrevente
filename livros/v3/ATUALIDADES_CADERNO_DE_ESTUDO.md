@@ -687,3 +687,68 @@ E) negociação do Código de Conduta do Mar do Sul da China.
 - **02/11/2026 — versão 1.7:** atualizada a PNAD com o resultado divulgado em 30/10; acrescentado o reajuste do QAV de 01/11; incluída a seleção da Lufthansa para a privatização parcial da TAP; adicionadas duas questões de revisão e gabarito comentado.
 - **02/11/2026 — versão 1.6 (registro intermediário):** mantida a comparação correta dos editais; refinado o cronograma operacional da Reforma Tributária; a consulta inicial não capturou o release da PNAD publicado em 30/10, corrigido na versão 1.7; ampliada a PeNSE com os dados de experimentação de cigarros eletrônicos e a nuance da RDC Anvisa; detalhada a Pre-COP de Fiji e o encontro de líderes em Tuvalu; atualizados trabalho infantil e OCHA; acrescentadas questões de revisão.
 - **28/10/2026 — versão 1.0:** caderno metodológico e primeiro boletim parcial de indicadores econômicos.
+
+
+## Questões novas — atualização de 07/12/2026
+
+**48.** O PLP 299/2026 passou a ser a:
+A) EC 142/2026.  
+B) Lei Complementar nº 239/2026, sancionada sem vetos em 24/11.  
+C) MP nº 1.405/2026.  
+D) Lei Ordinária nº 4.675/2025.  
+E) Resolução do Banco Central.
+
+**49.** A EC 142/2026 trata principalmente:
+A) da reforma tributária do consumo.  
+B) da jornada semanal de trabalho.  
+C) da segurança pública, com inclusão do Susp na Constituição e alterações nas competências constitucionais.  
+D) da criação do mercado regulado de carbono.  
+E) da reforma do sistema eleitoral.
+
+**50.** A MP nº 1.405/2026:
+A) criou o Ministério da Segurança Pública e reorganizou as atribuições do Ministério da Justiça.  
+B) extinguiu o Ministério da Defesa.  
+C) criou uma agência reguladora de energia.  
+D) instituiu o IPCA.  
+E) regulamentou a Lei Rouanet.
+
+**51.** Na nona fase da Operação 404, divulgada em 03/12/2026, foram bloqueados:
+A) 270 sites em um único estado.  
+B) 2.715 sites/domínios, além de aplicativos e perfis, em ação com participação internacional.  
+C) 24,6 milhões de sites.  
+D) apenas páginas de redes sociais, sem cooperação internacional.  
+E) 90 aplicativos e 2.715 pessoas.
+
+**52.** O leilão brasileiro de armazenamento por baterias, realizado em 02/12:
+A) contratou 2.172 MW de potência para reforçar o sistema elétrico, com previsão de operação a partir de 2028.  
+B) contratou 2.172 MWh de energia solar já produzida.  
+C) destinou baterias exclusivamente a veículos particulares.  
+D) encerrou a geração hidrelétrica.  
+E) foi realizado pelo Cade.
+
+**53.** Sobre o PL 4.675/2025, aprovado pela Câmara em 03/12:
+A) já é lei e extinguiu o Cade.  
+B) prevê mecanismos de defesa da concorrência nos mercados digitais e segue para o Senado.  
+C) proíbe toda plataforma estrangeira.  
+D) trata de proteção ambiental.  
+E) transfere decisões judiciais ao Banco Central.
+
+**54.** Segundo a divulgação do PNUD em 01/12/2026, o Brasil:
+A) caiu para a 183ª posição.  
+B) alcançou IDH 0,798 e a 83ª posição entre 193 países.  
+C) atingiu IDH 1,000.  
+D) passou a integrar automaticamente o grupo de IDH muito alto.  
+E) teve o indicador calculado apenas com base no PIB.
+
+### Gabarito comentado — questões 48 a 54
+
+48. **B.** A Câmara aprovou o projeto e ele foi sancionado sem vetos como LC 239/2026, publicada em edição extra do DOU em 24/11. A atualização corrige o status pendente registrado no corte de 23/11.  
+49. **C.** A EC 142/2026 constitucionaliza o Susp e altera dispositivos relativos à segurança pública; consultar o texto promulgado para o alcance completo das mudanças.  
+50. **A.** A MP nº 1.405, de 03/12, criou o Ministério da Segurança Pública; o antigo Ministério da Justiça e Segurança Pública passou a denominar-se Ministério da Justiça.  
+51. **B.** A operação mobilizou 11 países e bloqueou 2.715 sites/domínios, 17 aplicativos e 34 perfis; também atingiu grupos, canais e bots.  
+52. **A.** O dado divulgado é potência contratada em MW; os sistemas de armazenamento devem ampliar flexibilidade e confiabilidade do Sistema Interligado Nacional.  
+53. **B.** A proposta foi aprovada pela Câmara e encaminhada ao Senado; ainda não deve ser chamada de lei vigente.  
+54. **B.** O índice divulgado foi 0,798 e a posição, 83ª entre 193 países. O limiar de 0,800 não foi alcançado.
+
+### Histórico de atualização do caderno
+- **07/12/2026 — versão 2.2:** acrescentadas questões 48–54 e gabarito comentado; incorporados os desdobramentos da LC 239/2026, EC 142/2026, MP 1.405/2026, Operação 404, leilão de baterias, PL 4.675/2025 e IDH 2026.
