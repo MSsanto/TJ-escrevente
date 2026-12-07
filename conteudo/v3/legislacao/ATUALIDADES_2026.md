@@ -241,3 +241,42 @@ As questões e o gabarito comentado estão no arquivo [ATUALIDADES_CADERNO_DE_ES
 - **02/11/2026 — versão 1.7:** corrigida a fotografia do mercado de trabalho com o release da PNAD divulgado em 30/10 (5,2% de desocupação e 13,0% de subutilização no trimestre julho-setembro); incluídos o reajuste do QAV em 01/11, as projeções do FMI de outubro e a seleção da Lufthansa para a privatização parcial da TAP. Mantida a distinção entre dado observado, projeção e operação ainda sujeita a etapas posteriores.
 - **02/11/2026 — versão 1.6 (registro intermediário):** correção de conferência documental: o bloco de 3 questões e LBI arts. 79–87 que aparece antes no mesmo DJE pertence a outro edital; o Anexo VIII do Edital 02/2026 de Escrevente, p. 154–155, prevê 4 questões de Atualidades e LBI arts. 1º–13 e 34–38, exatamente como a edição 02/2025. A consulta inicial não capturou o release da PNAD publicado em 30/10; o dado foi corrigido na versão 1.7. Atualizados também economia, PeNSE, trabalho infantil, PRODES, seca, OCHA de 29/10 e agenda da COP31.
 - **26/10/2026:** fotografia inicial com calendário eleitoral, datas dos eventos esportivos e agenda da COP31.
+
+
+## 7. Atualização — 07/12/2026
+
+### Correção de situação legislativa: ajuste fiscal
+**24/11/2026 — Lei Complementar nº 239/2026.** O PLP 299/2026, cujo andamento em 23/11 ainda estava pendente na Câmara, teve o texto-base aprovado pela Câmara em 23/11 e foi aprovado com conclusão da tramitação em 24/11. Foi sancionado sem vetos e publicado em edição extra do DOU como LC 239/2026. A norma altera as regras fiscais para permitir ao Executivo limitar a execução de despesas visando às metas de resultado primário a partir de 2027. A meta de 2027 mencionada pela Câmara é superávit de R$ 18,7 bilhões após deduções. **Atualização importante:** substituir a anotação anterior de projeto pendente; agora é lei vigente.
+Fontes: [Câmara — sanção da LC 239/2026, 24/11](https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor) · [Câmara — aprovação do texto-base, 23/11](https://www.camara.leg.br/noticias/1322146-camara).
+
+### Política e segurança pública — Brasil
+**03/12/2026 — Emenda Constitucional nº 142/2026 (Segurança Pública).** Promulgada no Congresso, altera dispositivos constitucionais relativos à segurança pública, amplia a atuação da União e inclui o Sistema Único de Segurança Pública (Susp) no texto constitucional. O texto também acrescenta os arts. 144-A e 144-B à Constituição e trata de competências e integração dos órgãos de segurança. Estudar como mudança constitucional, distinta da medida provisória que reorganizou os ministérios.
+Fonte: [Planalto — EC 142, de 03/12/2026](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm) · [MJSP — promulgação](https://www.gov.br/mj/pt-br/assuntos/noticias/pec-da-seguranca-publica-e-promulgada-no-congresso-nacional).
+
+**03–04/12/2026 — criação do Ministério da Segurança Pública.** A MP nº 1.405, de 03/12/2026, publicada no DOU de 04/12, criou o Ministério da Segurança Pública e transformou o Ministério da Justiça e Segurança Pública em Ministério da Justiça. A nova pasta concentra a coordenação das políticas de segurança pública; a reorganização administrativa decorre de medida provisória, não da EC 142 isoladamente.
+Fonte: [Casa Civil — MP 1.405/2026](https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/dezembro/medida-provisoria-cria-ministerio-da-seguranca-publica-e-redefine-atribuicoes-do-ministerio-da-justica) · [MJSP — anúncio oficial](https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica/).
+
+**03–04/12/2026 — Operação 404, nona fase.** A ação coordenada pelo MJSP mobilizou 11 países, 14 Polícias Civis e instituições parceiras. No balanço divulgado, foram bloqueados 2.715 sites/domínios, 17 aplicativos e 34 perfis de redes sociais; a ação alcançou 4.209 grupos, canais e bots e mais de 24,6 milhões de usuários. O tema relaciona propriedade intelectual, crimes digitais, cooperação internacional e segurança dos dados. O número de 2.715 bloqueios é resultado operacional, não quantidade de prisões.
+Fontes: [MJSP — balanço inicial, 03/12](https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital/) · [MJSP — balanço consolidado, 04/12](https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-registra-crescimento-de-407-5-nos-bloqueios-de-sites-ilegais-e-alcanca-recordes-historicos-na-nona-fase).
+
+### Economia, tecnologia e energia — Brasil
+**02–03/12/2026 — primeiro leilão de baterias para o sistema elétrico.** O leilão de reserva de capacidade contratou 2.172 MW de potência em sistemas de armazenamento por baterias, com previsão de operação a partir de 2028. O governo informou investimentos de R$ 14,9 bilhões e deságio de 53,58%, com estimativa de economia superior a R$ 33 bilhões. O objetivo é reforçar segurança, confiabilidade e flexibilidade do Sistema Interligado Nacional, favorecendo a integração de fontes renováveis intermitentes. Não confundir potência contratada (MW) com energia (MWh).
+Fonte: [Secom — resultado do leilão, 03/12/2026](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-contrata-2gw-de-potencia-em-leilao-inedito-de-baterias-para-modernizar-o-setor-eletrico).
+
+**03/12/2026 — projeto de regulação concorrencial dos mercados digitais.** A Câmara aprovou o PL 4.675/2025, que prevê mecanismos de defesa da concorrência nos mercados digitais e uma superintendência específica no Cade. As decisões finais permanecem atribuídas ao Tribunal Administrativo do Cade. O texto segue para o Senado; portanto, não é lei vigente no corte desta atualização.
+Fonte: [Agência Câmara — aprovação, 03/12/2026](https://www.camara.leg.br/noticias/1325823-camara-aprova-projeto-que-regulamenta-concorrencia-de-mercados-digitais).
+
+### Sociedade e desenvolvimento humano — Brasil
+**01/12/2026 — atualização do IDH pelo PNUD.** O Brasil passou à 83ª posição entre 193 países, avançando duas posições. O índice informado foi 0,798, ante 0,784 em 2022; a publicação associa a série ao ano de referência 2025. O país ficou 0,002 ponto abaixo do patamar de 0,800, usado para o grupo de desenvolvimento humano muito alto. O IDH combina dimensões de saúde, educação e renda; não é sinônimo de PIB per capita nem mede sozinho desigualdade.
+Fonte: [MDS — divulgação do resultado do PNUD, 01/12/2026](https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/com-reducao-da-pobreza-e-forca-das-politicas-sociais-brasil-sobe-no-ranking-de-desenvolvimento-humano).
+
+### Cultura, direitos autorais e ambiente digital
+**03–04/12/2026 — combate à pirataria digital.** Além dos efeitos sobre propriedade intelectual e setores culturais e audiovisuais, o MJSP destacou riscos aos usuários de plataformas ilegais, como golpes, furto de dados e instalação de software malicioso. A Operação 404 é um caso concreto de cooperação policial transnacional no ambiente digital.
+Fonte: [MJSP — Operação 404](https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital/).
+
+### Indicadores ainda pendentes
+O IBGE prevê a divulgação do IPCA e INPC de novembro em **11/12/2026**. Até 07/12, não há resultado fechado de novembro a incorporar; não substituir por IPCA-15 ou estimativas.
+Fontes: [IBGE — calendário do IPCA](https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html) · [IBGE — calendário de divulgações](https://www.ibge.gov.br/calendario-de-divulgacoes.html).
+
+## 8. Histórico de atualização
+- **07/12/2026 — versão 2.2:** corrigida a situação do PLP 299/2026, agora LC 239/2026 vigente desde 24/11; acrescentadas EC 142/2026, MP 1.405/2026 e novo Ministério da Segurança Pública; Operação 404 (nona fase); leilão de armazenamento por baterias; PL 4.675/2025 sobre concorrência em mercados digitais; atualização do IDH brasileiro. Registrado que IPCA/INPC de novembro só têm divulgação prevista para 11/12.
